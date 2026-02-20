@@ -11,9 +11,7 @@ const companyLogos = [
 
 export const HeroBannerSection = (): JSX.Element => {
   return (
-    <section className="relative w-full overflow-hidden py-16 px-4">
-      <div className="absolute top-[-51px] left-[calc(50%_-_600px)] w-[1200px] h-[500px] bg-[#04585d59] rounded-[600px/250px] blur-[150px]" />
-
+    <section className="relative w-full overflow-hidden pt-16 pb-0 px-4">
       <img
         className="absolute top-0 left-0 w-full h-full object-cover pointer-events-none"
         alt="Frame"
@@ -45,7 +43,7 @@ export const HeroBannerSection = (): JSX.Element => {
         </p>
 
         <div className="flex gap-6 mt-8">
-          <Button className="w-[179px] h-[57px] bg-[#00ffff] hover:bg-[#00ffff]/90 text-[#222222] [font-family:'Manrope',Helvetica] font-semibold text-base tracking-[0.10px] rounded-[30px]">
+          <Button className="w-[179px] h-[57px] bg-[#00ffff] hover:bg-white hover:text-black text-[#222222] [font-family:'Manrope',Helvetica] font-semibold text-base tracking-[0.10px] rounded-[30px] transition-all duration-300">
             Our Services
           </Button>
           <Button
@@ -57,20 +55,7 @@ export const HeroBannerSection = (): JSX.Element => {
         </div>
 
         <div className="mt-16 w-full">
-          <p className="text-center text-[#b0b0b0bd] text-sm mb-6 [font-family:'Manrope',Helvetica]">
-            Scaled solutions for millions worldwide at unicorns and industry
-            leaders
-          </p>
-          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
-            {companyLogos.map((logo, index) => (
-              <div
-                key={index}
-                className={`${logo.color} text-2xl font-bold [font-family:'Manrope',Helvetica]`}
-              >
-                {logo.name}
-              </div>
-            ))}
-          </div>
+          {/* Section removed as requested. */}
         </div>
       </div>
     </section>

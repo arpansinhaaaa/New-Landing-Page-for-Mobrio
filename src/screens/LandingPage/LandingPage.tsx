@@ -2,22 +2,35 @@ import { Button } from "../../components/ui/button";
 import { Card, CardContent } from "../../components/ui/card";
 import { ClientLogosSection } from "./sections/ClientLogosSection";
 import { DifferentiatorsComparisonSection } from "./sections/DifferentiatorsComparisonSection/DifferentiatorsComparisonSection";
-import { FounderIntroductionSection } from "./sections/FounderIntroductionSection/FounderIntroductionSection";
+import { MobileEngineeringExpertiseSection } from "./sections/MobileEngineeringExpertiseSection/MobileEngineeringExpertiseSection";
+import FounderSection from "../../components/FounderSection";
 import { HeroBannerSection } from "./sections/HeroBannerSection";
 import { MainNavigationBarSection } from "./sections/MainNavigationBarSection";
-import { MobileEngineeringExpertiseSection } from "./sections/MobileEngineeringExpertiseSection/MobileEngineeringExpertiseSection";
 import { NewsletterSignupSection } from "./sections/NewsletterSignupSection";
 import { SiteFooterSection } from "./sections/SiteFooterSection/SiteFooterSection";
 
 export const LandingPage = (): JSX.Element => {
   return (
-    <div className="bg-[#222222] overflow-hidden w-full relative">
+    <div 
+      className="overflow-hidden w-full relative"
+      style={{
+        background: 'radial-gradient(circle at 50% 30%, rgba(0, 255, 220, 0.15), rgba(0, 0, 0, 0.95) 60%), #0b0f14'
+      }}
+    >
+      <div 
+        className="absolute inset-0 pointer-events-none"
+        style={{
+          backgroundImage: 'radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px)',
+          backgroundSize: '18px 18px',
+          opacity: 0.25
+        }}
+      />
       <MainNavigationBarSection />
       <HeroBannerSection />
       <ClientLogosSection />
       <MobileEngineeringExpertiseSection />
       <DifferentiatorsComparisonSection />
-      <FounderIntroductionSection />
+      <FounderSection />
       <NewsletterSignupSection />
       <SiteFooterSection />
 
@@ -42,7 +55,7 @@ export const LandingPage = (): JSX.Element => {
         <img
           className="w-[58.48px] h-[58.99px]"
           alt="Free code review"
-          src="/free-code-review.png"
+          src="/free_code.png"
         />
       </aside>
     </div>
