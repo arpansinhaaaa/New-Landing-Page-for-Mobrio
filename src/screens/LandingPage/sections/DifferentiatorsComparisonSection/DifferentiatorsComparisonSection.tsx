@@ -58,14 +58,10 @@ export const DifferentiatorsComparisonSection = (): JSX.Element => {
                   Category
                 </span>
               </div>
-              <div className="flex flex-col items-center justify-center p-8 bg-[#00ffff05] border-r border-b border-[#333333] min-h-[100px]">
-                <Badge
-                  variant="secondary"
-                  className="mb-2 bg-transparent border-0 [font-family:'Manrope',Helvetica] font-bold text-[#00ffff] text-sm tracking-[0] leading-normal"
-                >
-                  BEST VALUE
-                </Badge>
+              <div className="flex flex-col items-start justify-center p-8 bg-[#00ffff05] border-r border-b border-[#333333] min-h-[100px] group cursor-pointer transition-all duration-300 ease-in-out hover:scale-[1.02] hover:bg-cyan-400/10 hover:shadow-[0_0_40px_rgba(0,255,255,0.6)]">
+               c
                 <span className="[font-family:'Manrope',Helvetica] font-extrabold text-[#00ffff] text-lg tracking-[0] leading-normal">
+                  BEST VALUE  <br/>
                   Mobrio Studio
                 </span>
               </div>
@@ -92,9 +88,9 @@ export const DifferentiatorsComparisonSection = (): JSX.Element => {
                   </div>
                   <div
                     key={`mobrio-${index}`}
-                    className="flex items-center justify-center p-8 bg-[#00ffff05] border-r border-b border-[#333333] min-h-[100px]"
+                    className="flex items-start justify-center p-8 bg-[#00ffff05] border-r border-b border-[#333333] min-h-[100px] cursor-pointer transition-all duration-300 ease-in-out hover:scale-[1.02] hover:bg-cyan-400/10 hover:shadow-[0_0_40px_rgba(0,255,255,0.6)]"
                   >
-                    <span className="[font-family:'Manrope',Helvetica] font-semibold text-[#ffffffcc] text-base text-center tracking-[0] leading-normal">
+                    <span className="[font-family:'Manrope',Helvetica] font-semibold text-[#ffffffcc] text-base text-left tracking-[0] leading-normal">
                       {row.mobrio}
                     </span>
                   </div>

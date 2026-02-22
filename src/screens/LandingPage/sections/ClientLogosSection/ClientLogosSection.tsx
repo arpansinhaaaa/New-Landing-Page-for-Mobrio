@@ -123,7 +123,7 @@ export const ClientLogosSection = (): JSX.Element => {
               key={logo.src + '-' + idx}
               src={logo.src}
               alt={logo.alt}
-              className="flex-shrink-0 h-12 w-auto object-contain select-none opacity-80 hover:opacity-100 transition-opacity duration-200"
+              className={`flex-shrink-0 object-contain select-none opacity-80 hover:opacity-100 transition-opacity duration-200 ${logo.className || 'h-12 w-auto'}`}
               draggable={false}
               aria-hidden={idx >= logos.length}
             />
